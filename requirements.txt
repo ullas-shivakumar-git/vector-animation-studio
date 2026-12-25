@@ -1,0 +1,19 @@
+# Vector Animation Studio - Python dependencies
+# Install: python -m pip install -r requirements.txt
+# System tools (not pip): FFmpeg and ffprobe on PATH.
+
+# Model providers (used only through core/ask_ai.py)
+google-genai>=3.12.0,<4
+groq>=1.7.0,<2
+
+# Typed models for model output (brief_engine/models.py)
+pydantic>=2.14.4,<3
+
+# Brief schema validation (brief_engine/schema/brief.schema.json)
+jsonschema>=4.26.0,<5
+
+# Load GEMINI_API_KEY / GROQ_API_KEY from a local .env into the environment
+python-dotenv>=1.2.4,<2
+
+# Tests (tests/brief_engine/)
+pytest>=9.2.0,<10
